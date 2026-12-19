@@ -1,6 +1,6 @@
 # Segmentasi Bandara AS Berdasarkan Penyebab Keterlambatan Penerbangan
 
-Final Project **Unsupervised Machine Learning**, S1-SADA, Gasal 2026/2027, **Kelompok 9**
+Final Project **Unsupervised Machine Learning**, S1-SADA, Gasal 2026/2027, **Kelompok 7**
 
 ## Tujuan proyek
 
