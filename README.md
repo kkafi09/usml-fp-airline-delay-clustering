@@ -82,8 +82,8 @@ Notebook dapat dijalankan dari root repositori maupun dari folder `notebooks/`. 
 ## Deklarasi penggunaan AI
 
 - **Alat AI:** Claude (Anthropic), digunakan melalui Claude Code, dan ChatGPT (OpenAI) melalui Codex.
-- **Tujuan penggunaan:** Sebagai asisten untuk menulis dan merapikan kode Python, menelusuri galat, menyunting teks penjelasan di notebook dan README, serta menyusun draf prompt tata letak infografis. Rumusan masalah, pemilihan variabel, metode yang dibandingkan, jumlah cluster, dan rekomendasi akhir diputuskan oleh tim.
-- **Bagian yang dibantu:** Kode dan narasi `notebooks/main.ipynb`, penyuntingan teks `notebooks/main.ipynb` dan `README.md`, `.gitignore`, serta draf prompt infografis.
+- **Tujuan penggunaan:** Sebagai asisten untuk menulis dan merapikan kode Python, menelusuri galat, menyunting teks penjelasan di notebook dan README, menyusun draf prompt tata letak infografis, serta mencari referensi tata letak infografis menggunakan Claude. Rumusan masalah, pemilihan variabel, metode yang dibandingkan, jumlah cluster, dan rekomendasi akhir diputuskan oleh tim.
+- **Bagian yang dibantu:** Kode dan narasi `notebooks/main.ipynb`, penyuntingan teks `notebooks/main.ipynb` dan `README.md`, `.gitignore`, serta draf prompt dan referensi tata letak infografis.
 - **Verifikasi oleh tim:** Tim menjalankan ulang seluruh notebook dari awal hingga akhir tanpa galat, memeriksa alasan setiap keputusan pra-pemrosesan (agregasi per bandara, fitur rasio, transformasi Yeo-Johnson) dan pemilihan k, serta mencocokkan angka pada infografis (silhouette, Davies–Bouldin, ARI bootstrap, ukuran dan profil cluster) dengan output notebook.
 
 Tim bertanggung jawab atas seluruh kode, analisis, visualisasi, dan kesimpulan yang dikumpulkan.
