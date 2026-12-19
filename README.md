@@ -26,9 +26,9 @@ Penjelasan lengkap, keterbatasan, dan pemeriksaan stabilitas ada di notebook.
 
 | Nama | NRP | Kontribusi |
 |---|---|---|
-| Muhammad Razan Thariq Aqil | 5052241025 | _[isi kontribusi]_ |
+| Muhammad Razan Thariq Aqil | 5052241025 | Menyusun kode analisis, membantu pembuatan infografis, dan membantu menyusun repositori GitHub. |
 | Juan Glory | 5052241031 | _[isi kontribusi]_ |
-| Muhammad Kafanal Kafi | 5052241039 | _[isi kontribusi]_ |
+| Muhammad Kafanal Kafi | 5052241039 | Menyusun kode analisis, membantu pembuatan infografis, dan membantu menyusun repositori GitHub. |
 
 ## Sumber data
 
